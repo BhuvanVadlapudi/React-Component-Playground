@@ -1,0 +1,50 @@
+.container {
+    width: 100;
+    margin: 40px auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.form {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.form select {
+    padding: 8px 12px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    background-color: #f5f5f5;
+    cursor: pointer;
+}
+
+.form input {
+    margin: 10px;
+    flex: 1;
+    padding: 6px;
+}
+
+.addbtn {
+    margin: 10px;
+}
+
+.list {
+    margin-top: 20px;
+    width: 90%;
+    margin-top: 20px;
+    padding: 0;
+}
+
+.emptyState {
+    height: 50vh;
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    font-size: 20px;
+}
