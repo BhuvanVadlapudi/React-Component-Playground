@@ -25,6 +25,8 @@ npm install
 npm run dev
 ```
 ### Project Structure
+
+```
 src/
 │
 ├── components/
@@ -49,7 +51,7 @@ src/
 │
 ├── App.jsx
 └── main.jsx
-
+```
 
 ### Components Overview
 
